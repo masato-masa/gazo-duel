@@ -10,7 +10,12 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="ガゾデュエル" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <style data-no-zoom>html{touch-action:pan-x pan-y}</style>
+    <script data-no-zoom>
+      ['gesturestart','gesturechange','gestureend'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault()})});
+      document.addEventListener('touchmove',function(e){if(e.touches.length>1)e.preventDefault()},{passive:false});
+    </script>
     <title>ガゾデュエル</title>
     <script type="module" crossorigin src="/gazo-duel/assets/index-Dtj4AhQ7.js"></script>
     <link rel="stylesheet" crossorigin href="/gazo-duel/assets/index-CR9DPUfR.css">
